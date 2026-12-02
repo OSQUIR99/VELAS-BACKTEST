@@ -1,18 +1,18 @@
-Panel cripto · cierre diario 2026-11-30 (UTC) · generado 2026-12-01 16:15
-BTC 59,613 · permiso de régimen: no · diario bajista · 4h bajista · 1h lateral
-Prima de Coinbase (7 d): +0.0020 % → +1 al medio plazo
-Exceso de OI: +13.3 puntos → ALARMA (−1) (Binance (data.binance.vision))
-Financiación alta (≥ 0,02 %/8 h; ETH ≥ 0,03 %): ninguna · BTC 0.0048 · ETH 0.0026
-BTC: DVOL 52.31 · día de ±5 % en 7 d: 63.3 % · día de ±10 %: 7.4 % (racha: False, día de 5 %: False)
-ETH: DVOL 63.63 · día de ±5 % en 7 d: 69.8 % · día de ±10 %: 17.2 % (racha: False, día de 5 %: False)
-ETF semana hasta 2026-11-27: -1,720 M$ (p10/p90 de 52 semanas: -1,409 / +918) · 2 semanas de salidas: True
-Ciclo: precio/media 200 semanas 0.872 (percentil 3.8) · MVRV-Z 0.216
+Panel cripto · cierre diario 2026-12-01 (UTC) · generado 2026-12-02 21:42
+BTC 59,696 · permiso de régimen: no · diario bajista · 4h bajista · 1h bajista
+Prima de Coinbase (7 d): +0.0016 % → +1 al medio plazo
+Exceso de OI: +6.0 puntos → sin alarma (Binance (data.binance.vision))
+Financiación alta (≥ 0,02 %/8 h; ETH ≥ 0,03 %): ninguna · BTC 0.0043 · ETH 0.0039
+BTC: DVOL 49.73 · día de ±5 % en 7 d: 41.5 % · día de ±10 %: 7.4 % (racha: False, día de 5 %: False)
+ETH: DVOL 60.19 · día de ±5 % en 7 d: 69.8 % · día de ±10 %: 17.2 % (racha: False, día de 5 %: False)
+ETF semana hasta 2026-11-27: -1,734 M$ (p10/p90 de 52 semanas: -1,409 / +918) · 2 semanas de salidas: True
+Ciclo: precio/media 200 semanas 0.872 (percentil 3.8) · MVRV-Z 0.218
 Altcoins permitidas: ninguna
 BTC 4h: estado C+ en la caja 58,050.00-62,248.91 · P(salida final alcista) 31.7 % · casos parecidos None
 ETH 4h: estado B en la caja 1,538.00-1,836.00 · P(salida final alcista) 53.6 % · casos parecidos {'B tercio medio': 52.3}
 BTC Elliott 4h: tramo desde 57,873.00 (sube), lleva 0.83 del anterior · 1.0 en 62,248.91: 77.9 % · 1.272 en 63,495.38: 57.0 % · 1.618 en 65,117.09: 34.7 % · 2.0 en 66,955.69: 23.7 %
 ETH Elliott 4h: tramo desde 1,603.23 (sube), lleva 0.81 del anterior · 1.0 en 1,755.22: 75.7 % · 1.272 en 1,799.00: 55.4 % · 1.618 en 1,856.27: 33.7 % · 2.0 en 1,921.62: 23.0 %
-BTC caja 4h (WS-02): posición 0.70 → rompe primero arriba 80 %
-ETH caja 4h (WS-02): posición 0.53 → rompe primero arriba 61 %
-Próxima apertura de Nueva York: 2026-12-02 14:30 UTC (franja de más volatilidad, sin dirección)
-Guardado en ../historial/json/2026-11-30.json
+BTC caja 4h (WS-02): posición 0.42 → rompe primero arriba 47 %
+ETH caja 4h (WS-02): posición 0.41 → rompe primero arriba 45 %
+Próxima apertura de Nueva York: 2026-12-03 14:30 UTC (franja de más volatilidad, sin dirección)
+Guardado en ../historial/json/2026-12-01.json
