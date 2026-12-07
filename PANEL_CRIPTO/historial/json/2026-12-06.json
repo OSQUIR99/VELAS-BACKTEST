@@ -1,0 +1,801 @@
+{
+ "generado_utc": "2026-12-07 08:31",
+ "errores": {},
+ "fecha_cierre_diario": "2026-12-06",
+ "tendencia": {
+  "BTC": {
+   "cierre": 46428.74,
+   "sma50": 69225.59,
+   "sma200": 70763.37359999999,
+   "permiso_regimen": false,
+   "largo_1d": "bajista",
+   "medio_4h": "bajista",
+   "corto_1h": "lateral",
+   "vela_4h": "2026-12-07 04:00:00+00:00"
+  },
+  "ETH": {
+   "cierre": 1431.96,
+   "sma50": 1991.7246,
+   "sma200": 2079.63345,
+   "permiso_regimen": false,
+   "largo_1d": "bajista",
+   "medio_4h": "bajista",
+   "corto_1h": "lateral",
+   "vela_4h": "2026-12-07 04:00:00+00:00"
+  },
+  "HYPE": {
+   "cierre": 62.4,
+   "sma50": 72.46438,
+   "sma200": 71.3602,
+   "permiso_regimen": false,
+   "largo_1d": "bajista",
+   "medio_4h": "bajista",
+   "corto_1h": "lateral",
+   "vela_4h": "2026-12-07 04:00:00+00:00"
+  }
+ },
+ "prima_coinbase": {
+  "media_7d_pct": -0.0026,
+  "ultimo_dia_pct": -0.0264,
+  "positiva": false,
+  "sesgo_medio_plazo_BTC": 0,
+  "rentab_media_7d_en_su_quintil_pct": -0.5,
+  "fuente_usdt": "CoinMetrics",
+  "lectura": "media de 7 días > 0 → +1 al medio plazo de BTC (+1,4 puntos a 7 días en 2023-26)"
+ },
+ "exceso_oi": {
+  "puntos": 8.48,
+  "oi_usd_millones": 5124,
+  "alarma": false,
+  "fuente": "Binance (data.binance.vision)",
+  "lectura": "> 10 puntos → −1 al medio plazo de BTC (−2,5 puntos a 7 días; caída del 10 % en 7 días: 21 % frente a 9 %)"
+ },
+ "financiacion": {
+  "umbral_pct_8h": "0,02 % (0,03 % en ETH)",
+  "por_activo": {
+   "BTC": {
+    "pct_8h": -0.0009,
+    "max_7d": 0.0066,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "ETH": {
+    "pct_8h": -0.0058,
+    "max_7d": 0.0042,
+    "umbral": 0.03,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "AAVE": {
+    "pct_8h": -0.0121,
+    "max_7d": 0.0078,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "SOL": {
+    "pct_8h": -0.0082,
+    "max_7d": 0.01,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "XRP": {
+    "pct_8h": -0.0009,
+    "max_7d": 0.0088,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "ADA": {
+    "pct_8h": -0.0139,
+    "max_7d": 0.01,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "LINK": {
+    "pct_8h": -0.0009,
+    "max_7d": 0.0081,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "ZEC": {
+    "pct_8h": 0.0055,
+    "max_7d": 0.0072,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "BNB": {
+    "pct_8h": -0.005,
+    "max_7d": 0.0078,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "UNI": {
+    "pct_8h": 0.0049,
+    "max_7d": 0.01,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "HBAR": {
+    "pct_8h": 0.0005,
+    "max_7d": 0.01,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "ONDO": {
+    "pct_8h": 0.0092,
+    "max_7d": 0.0099,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "OKX"
+   },
+   "HYPE": {
+    "pct_8h": 0.0094,
+    "max_7d": 0.0187,
+    "umbral": 0.02,
+    "alarma": false,
+    "fuente": "Hyperliquid"
+   }
+  },
+  "lectura": "media del día ≥ 0,02 % cada 8 h (0,03 % en ETH): bandera de riesgo; en altcoins, un día de −10 % en la semana pasa del 18 % al 57 %. Umbrales válidos para Binance y OKX. Hyperliquid paga unas 3 veces más: allí el equivalente es 0,05 % en BTC, 0,06 % en ETH y SOL y 0,02 % en HYPE (en SOL y HYPE: 37 % frente a 14 %)."
+ },
+ "riesgo": {
+  "BTC": {
+   "dvol": 88.81,
+   "vol30_diaria_pct": 4.1,
+   "dvol_menos_realizada_log": 0.125,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_5pct_en_7d": 100.0,
+   "P_dia_10pct_en_7d_por_dvol": 33.3,
+   "P_dia_10pct_en_7d_regla_base": 14.8,
+   "aviso_sorpresa": false
+  },
+  "ETH": {
+   "dvol": 90.46,
+   "vol30_diaria_pct": 3.99,
+   "dvol_menos_realizada_log": 0.171,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_5pct_en_7d": 100.0,
+   "P_dia_10pct_en_7d_por_dvol": 27.3,
+   "P_dia_10pct_en_7d_regla_base": 34.4,
+   "aviso_sorpresa": false
+  },
+  "AAVE": {
+   "vol30_diaria_pct": 5.43,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 48.6
+  },
+  "SOL": {
+   "vol30_diaria_pct": 4.61,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 41.7
+  },
+  "XRP": {
+   "vol30_diaria_pct": 4.13,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 41.7
+  },
+  "ADA": {
+   "vol30_diaria_pct": 4.24,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 41.7
+  },
+  "LINK": {
+   "vol30_diaria_pct": 3.83,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 30.0
+  },
+  "ZEC": {
+   "vol30_diaria_pct": 7.47,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 64.2
+  },
+  "BNB": {
+   "vol30_diaria_pct": 4.49,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 41.7
+  },
+  "UNI": {
+   "vol30_diaria_pct": 6.02,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 64.2
+  },
+  "HBAR": {
+   "vol30_diaria_pct": 5.26,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 48.6
+  },
+  "ONDO": {
+   "vol30_diaria_pct": 4.49,
+   "racha_10pct_2d": true,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_10pct_en_7d": 41.7
+  },
+  "HYPE": {
+   "vol30_diaria_pct": 4.15,
+   "racha_10pct_2d": false,
+   "dia_5pct_ultima_semana": true,
+   "P_dia_5pct_en_7d": 97.4,
+   "P_dia_10pct_en_7d": 34.7
+  }
+ },
+ "niveles_BTC": {
+  "atr_diario": 3922.5,
+  "maximo_ayer": 47314.31,
+  "minimo_ayer": 42938.99,
+  "dist_max_atr": 0.23,
+  "dist_min_atr": 0.89,
+  "P_tocar_max_24h": 69,
+  "P_tocar_min_24h": 17,
+  "P_tocar_caida_en_7d": {
+   "3.2": 53,
+   "4.8": 36,
+   "9.0": 12,
+   "16.7": 2
+  }
+ },
+ "ciclo": {
+  "fecha": "2026-12-06",
+  "precio_entre_media_200_semanas": 0.677,
+  "percentil_4_anos": 0.2,
+  "mvrv_z": -0.176,
+  "fecha_mvrv": "2026-12-06",
+  "lectura": "contexto de meses: < 1,25 veces la media de 200 semanas y MVRV-Z < 1 = barato; > 2 y MVRV-Z 2-3 = caro (este ciclo)"
+ },
+ "etf": {
+  "semana_hasta": "2026-12-04",
+  "dias": 5,
+  "flujo_semana_M": -1297,
+  "semana_anterior_M": -1734,
+  "p90_52s_M": 918,
+  "p10_52s_M": -1483,
+  "dos_semanas_de_salidas": true,
+  "salida_fuerte": false,
+  "entrada_fuerte": false,
+  "lectura": "entradas fuertes: nada; salidas fuertes (≤ p10 de 52 semanas) o 2 semanas de salidas: aviso de semanas flojas"
+ },
+ "contexto": {
+  "stablecoins_30d_pct": -4.45,
+  "miedo_y_codicia": 8,
+  "nota": "solo contexto: no predicen"
+ },
+ "altcoins": {
+  "regimen_btc": false,
+  "por_moneda": {
+   "AAVE": {
+    "cierre": 85.26,
+    "sobre_sma50": false,
+    "rsi14": 35.8,
+    "regimen_alt": false,
+    "alt_btc_subiendo": false,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "SOL": {
+    "cierre": 61.2,
+    "sobre_sma50": false,
+    "rsi14": 31.2,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "XRP": {
+    "cierre": 0.7698,
+    "sobre_sma50": false,
+    "rsi14": 25.0,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "ADA": {
+    "cierre": 0.1291,
+    "sobre_sma50": false,
+    "rsi14": 31.3,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "LINK": {
+    "cierre": 7.548,
+    "sobre_sma50": false,
+    "rsi14": 29.3,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "ZEC": {
+    "cierre": 818.18,
+    "sobre_sma50": false,
+    "rsi14": 45.4,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "BNB": {
+    "cierre": 458.57,
+    "sobre_sma50": false,
+    "rsi14": 27.2,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "UNI": {
+    "cierre": 4.008,
+    "sobre_sma50": false,
+    "rsi14": 32.7,
+    "regimen_alt": false,
+    "alt_btc_subiendo": false,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "HBAR": {
+    "cierre": 0.05,
+    "sobre_sma50": false,
+    "rsi14": 40.6,
+    "regimen_alt": false,
+    "alt_btc_subiendo": true,
+    "permitida": false,
+    "regla_triple_aviso": false
+   },
+   "ONDO": {
+    "cierre": 0.2306,
+    "sobre_sma50": false,
+    "rsi14": 24.5,
+    "regimen_alt": false,
+    "alt_btc_subiendo": false,
+    "permitida": false,
+    "regla_triple_aviso": false
+   }
+  },
+  "lectura": "permitida = BTC en régimen + altcoin sobre su SMA50 + RSI14 > 55 (+5 puntos a 14 días en 2023-26)"
+ },
+ "fases": {
+  "BTC 4h": {
+   "estado": "D-",
+   "suelo": 48611.1,
+   "techo": 61500.0,
+   "altura": 12888.9,
+   "mitad": 55055.55,
+   "caja_desde": "2026-12-04 16:00:00+00:00",
+   "velas_en_la_caja": 15,
+   "velas_en_el_estado": 9,
+   "cierre": 47879.16,
+   "posicion": -0.057,
+   "historial": [
+    [
+     "2026-12-04 16:00:00+00:00",
+     "NADA",
+     "B",
+     "caja"
+    ],
+    [
+     "2026-12-05 16:00:00+00:00",
+     "B",
+     "D-",
+     "ruptura_bajista"
+    ]
+   ],
+   "spring_fallido": false,
+   "utad_fallido": false,
+   "extension_bajista": 42166.65,
+   "extension_alcista": 67944.45,
+   "P_salida_final_alcista": 19.0,
+   "objetivo_1_altura": 35722.2,
+   "calidad_ruptura": {
+    "celda": "tendencia a favor y volumen ≥ 1,5",
+    "tendencia_a_favor": true,
+    "volumen_vela_ruptura": 8.29,
+    "vela_ruptura": "2026-12-04 20:00:00+00:00",
+    "n": 422,
+    "aguanta": 84.1,
+    "objetivo_1_altura": 48.6,
+    "vuelve_a_la_mitad": 21.8
+   },
+   "P_siguiente_estado": {
+    "E-": 62.1,
+    "B": 37.6
+   },
+   "casos_parecidos": {
+    "D- sin Spring fallido antes": 46.2
+   }
+  },
+  "BTC 1d": {
+   "estado": "sin caja activa",
+   "ultima_transicion": [
+    "2026-11-16 00:00:00+00:00",
+    "D-",
+    "E-",
+    "extension"
+   ]
+  },
+  "BTC caja 4h (WS-02)": "sin caja activa",
+  "BTC caja 1d (MV-10)": "sin caja activa",
+  "BTC Elliott 4h": {
+   "ultimo_pivote": "L",
+   "fecha_pivote": "2026-12-05 12:00:00+00:00",
+   "precio_pivote": 40832.87,
+   "pivote_anterior": 61500.0,
+   "tramo_anterior_pct": 50.61395390527288,
+   "theta_pct": 12.619166429048285,
+   "r_actual": 0.38870230175380477,
+   "r_extremo": 0.4185624732547457,
+   "extremo_del_tramo": 48468.28,
+   "niveles_cuantiles": {
+    "25": 53069.33434679559,
+    "50": 59761.92127621803,
+    "75": 74860.10233186984
+   },
+   "fibonacci": {
+    "0.236": {
+     "precio": 44976.54548784693,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.382": {
+     "precio": 47747.915449412285,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.5": {
+     "precio": 50112.08940964246,
+     "P_llega": 94.1,
+     "estado": "pendiente"
+    },
+    "0.618": {
+     "precio": 52593.32227101256,
+     "P_llega": 83.3,
+     "estado": "pendiente"
+    },
+    "0.786": {
+     "precio": 56339.36670463239,
+     "P_llega": 67.7,
+     "estado": "pendiente"
+    },
+    "1.0": {
+     "precio": 61500.0,
+     "P_llega": 49.3,
+     "estado": "pendiente"
+    },
+    "1.272": {
+     "precio": 68747.11108680215,
+     "P_llega": 36.1,
+     "estado": "pendiente"
+    },
+    "1.618": {
+     "precio": 79212.88216251448,
+     "P_llega": 22.0,
+     "estado": "pendiente"
+    },
+    "2.0": {
+     "precio": 92627.58165174283,
+     "P_llega": 15.0,
+     "estado": "pendiente"
+    },
+    "2.618": {
+     "precio": 119305.65382728768,
+     "P_llega": 9.0,
+     "estado": "pendiente"
+    }
+   },
+   "nota_fibonacci": "P_llega = probabilidad de que el tramo en curso llegue a ese nivel, dado lo que ya ha recorrido. Los niveles de Fibonacci no frenan más que otros cercanos; la zona 0,45-0,70 frena algo más que el azar (22 % frente a 20 % en BTC y ETH, 24 % frente a 21 % en altcoins) y el nivel 1,0 (el extremo anterior) frena menos: si llega a 0,97, sigue más allá de 1,03 el 95 % de las veces frente al 93 % del azar.",
+   "invalidacion": 40832.87,
+   "nota": "Etiqueta descriptiva: el estado de onda no mejora ninguna probabilidad."
+  },
+  "BTC Elliott 1d": {
+   "ultimo_pivote": "H",
+   "fecha_pivote": "2026-11-23 00:00:00+00:00",
+   "precio_pivote": 64603.12,
+   "pivote_anterior": 55130.0,
+   "tramo_anterior_pct": 17.183239615454383,
+   "theta_pct": 25.345093140622154,
+   "r_actual": 2.0832869064081336,
+   "r_extremo": 2.893227901019492,
+   "extremo_del_tramo": 40832.87,
+   "niveles_cuantiles": {
+    "25": 58368.63976780444,
+    "50": 55745.341136945026,
+    "75": 51089.60587417377
+   },
+   "fibonacci": {
+    "0.236": {
+     "precio": 62230.20543000007,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.382": {
+     "precio": 60806.06110791527,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.5": {
+     "precio": 59678.89078727922,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.618": {
+     "precio": 58572.61497795624,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.786": {
+     "precio": 57032.86775261101,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "1.0": {
+     "precio": 55130.0,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "1.272": {
+     "precio": 52802.75425170926,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "1.618": {
+     "precio": 49983.78195565055,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "2.0": {
+     "precio": 47045.977036403194,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "2.618": {
+     "precio": 42654.37798073862,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    }
+   },
+   "nota_fibonacci": "P_llega = probabilidad de que el tramo en curso llegue a ese nivel, dado lo que ya ha recorrido. Los niveles de Fibonacci no frenan más que otros cercanos; la zona 0,45-0,70 frena algo más que el azar (22 % frente a 20 % en BTC y ETH, 24 % frente a 21 % en altcoins) y el nivel 1,0 (el extremo anterior) frena menos: si llega a 0,97, sigue más allá de 1,03 el 95 % de las veces frente al 93 % del azar.",
+   "invalidacion": 64603.12,
+   "nota": "Etiqueta descriptiva: el estado de onda no mejora ninguna probabilidad."
+  },
+  "ETH 4h": {
+   "estado": "B",
+   "suelo": 1243.2,
+   "techo": 1726.0,
+   "altura": 482.8,
+   "mitad": 1484.6,
+   "caja_desde": "2026-12-06 00:00:00+00:00",
+   "velas_en_la_caja": 7,
+   "velas_en_el_estado": 7,
+   "cierre": 1489.59,
+   "posicion": 0.51,
+   "historial": [
+    [
+     "2026-12-06 00:00:00+00:00",
+     "NADA",
+     "B",
+     "caja"
+    ]
+   ],
+   "spring_fallido": false,
+   "utad_fallido": false,
+   "extension_bajista": 1001.8,
+   "extension_alcista": 1967.4,
+   "P_salida_final_alcista": 53.6,
+   "P_siguiente_estado": {
+    "C+": 29.5,
+    "C-": 29.8,
+    "D+": 21.8,
+    "D-": 18.5
+   },
+   "casos_parecidos": {
+    "B tercio medio": 52.3
+   }
+  },
+  "ETH 1d": {
+   "estado": "B",
+   "suelo": 1538.0,
+   "techo": 2450.0,
+   "altura": 912.0,
+   "mitad": 1994.0,
+   "caja_desde": "2026-11-24 00:00:00+00:00",
+   "velas_en_la_caja": 12,
+   "velas_en_el_estado": 2,
+   "cierre": 1431.96,
+   "posicion": -0.116,
+   "historial": [
+    [
+     "2026-11-24 00:00:00+00:00",
+     "NADA",
+     "B",
+     "caja"
+    ],
+    [
+     "2026-12-03 00:00:00+00:00",
+     "B",
+     "C+",
+     "spring"
+    ],
+    [
+     "2026-12-04 00:00:00+00:00",
+     "C+",
+     "B",
+     "spring_fallido"
+    ]
+   ],
+   "spring_fallido": false,
+   "utad_fallido": false,
+   "extension_bajista": 1082.0,
+   "extension_alcista": 2906.0,
+   "P_salida_final_alcista": 53.0
+  },
+  "ETH caja 4h (WS-02)": "sin caja activa",
+  "ETH caja 1d (MV-10)": "sin caja activa",
+  "ETH Elliott 4h": {
+   "ultimo_pivote": "L",
+   "fecha_pivote": "2026-12-05 12:00:00+00:00",
+   "precio_pivote": 1243.2,
+   "pivote_anterior": 1665.0,
+   "tramo_anterior_pct": 33.928571428571416,
+   "theta_pct": 11.602657479842005,
+   "r_actual": 0.6189307445527013,
+   "r_extremo": 0.6424044400950754,
+   "extremo_del_tramo": 1499.84,
+   "niveles_cuantiles": {
+    "25": 1498.7868455196735,
+    "50": 1631.2972771606273,
+    "75": 1915.6377700480766
+   },
+   "fibonacci": {
+    "0.236": {
+     "precio": 1331.9351655377159,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.382": {
+     "precio": 1389.9736833773052,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.5": {
+     "precio": 1438.724435046545,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.618": {
+     "precio": 1489.1850290075765,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.786": {
+     "precio": 1564.0958555391796,
+     "P_llega": 83.7,
+     "estado": "pendiente"
+    },
+    "1.0": {
+     "precio": 1665.0,
+     "P_llega": 60.9,
+     "estado": "pendiente"
+    },
+    "1.272": {
+     "precio": 1802.7012427970737,
+     "P_llega": 44.7,
+     "estado": "pendiente"
+    },
+    "1.618": {
+     "precio": 1994.4442352780043,
+     "P_llega": 27.2,
+     "estado": "pendiente"
+    },
+    "2.0": {
+     "precio": 2229.910714285714,
+     "P_llega": 18.5,
+     "estado": "pendiente"
+    },
+    "2.618": {
+     "precio": 2671.130672247327,
+     "P_llega": 11.1,
+     "estado": "pendiente"
+    }
+   },
+   "nota_fibonacci": "P_llega = probabilidad de que el tramo en curso llegue a ese nivel, dado lo que ya ha recorrido. Los niveles de Fibonacci no frenan más que otros cercanos; la zona 0,45-0,70 frena algo más que el azar (22 % frente a 20 % en BTC y ETH, 24 % frente a 21 % en altcoins) y el nivel 1,0 (el extremo anterior) frena menos: si llega a 0,97, sigue más allá de 1,03 el 95 % de las veces frente al 93 % del azar.",
+   "invalidacion": 1243.2,
+   "nota": "Etiqueta descriptiva: el estado de onda no mejora ninguna probabilidad."
+  },
+  "ETH Elliott 1d": {
+   "ultimo_pivote": "H",
+   "fecha_pivote": "2026-11-04 00:00:00+00:00",
+   "precio_pivote": 2450.0,
+   "pivote_anterior": 2174.08,
+   "tramo_anterior_pct": 12.691345304680613,
+   "theta_pct": 25.818197799160487,
+   "r_actual": 4.49475168341899,
+   "r_extremo": 5.677816215031271,
+   "extremo_del_tramo": 1243.2,
+   "niveles_cuantiles": {
+    "25": 2269.635541578574,
+    "50": 2192.3397602981136,
+    "75": 2052.9012084654596
+   },
+   "fibonacci": {
+    "0.236": {
+     "precio": 2381.8801842544467,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.382": {
+     "precio": 2340.6899427461913,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.5": {
+     "precio": 2307.920275919426,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.618": {
+     "precio": 2275.609384535032,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "0.786": {
+     "precio": 2230.386364935961,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "1.0": {
+     "precio": 2174.08,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "1.272": {
+     "precio": 2104.5598826816363,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "1.618": {
+     "precio": 2019.3293268285395,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "2.0": {
+     "precio": 1929.2342230204079,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    },
+    "2.618": {
+     "precio": 1791.9116338250576,
+     "P_llega": null,
+     "estado": "ya alcanzado"
+    }
+   },
+   "nota_fibonacci": "P_llega = probabilidad de que el tramo en curso llegue a ese nivel, dado lo que ya ha recorrido. Los niveles de Fibonacci no frenan más que otros cercanos; la zona 0,45-0,70 frena algo más que el azar (22 % frente a 20 % en BTC y ETH, 24 % frente a 21 % en altcoins) y el nivel 1,0 (el extremo anterior) frena menos: si llega a 0,97, sigue más allá de 1,03 el 95 % de las veces frente al 93 % del azar.",
+   "invalidacion": 2450.0,
+   "nota": "Etiqueta descriptiva: el estado de onda no mejora ninguna probabilidad."
+  },
+  "HYPE caja 1d (WS-02)": "sin caja activa"
+ },
+ "reloj": {
+  "proxima_apertura_nueva_york_utc": "2026-12-07 14:30",
+  "lectura": "de 9:30 a 11:00 de Nueva York es la franja en la que BTC más se mueve (la 1.ª de 48 medias horas en 2023-26; el rango de 9:30-9:45 mide un 0,6 % de mediana). No da dirección: el RRA de Álvaro pierde de -0,11 a -0,27 R por operación. Sirve para no abrir justo antes ni poner stops ajustados en esa franja. No descuenta festivos de la bolsa."
+ }
+}
