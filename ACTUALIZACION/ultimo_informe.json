@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-08 13:42:02.375595",
- "nuevas": 38952,
+ "hora": "2026-12-09 15:31:31.547673",
+ "nuevas": 39497,
  "avisos": [],
  "errores": [
-  "CARPETA_DE_BACKTEST/ACCIONES|GM|1d: ERROR RuntimeError: NYSE:GM 1d: symbol_error ['cs_qfhykrsihrer', 'sds_sym_1', 'invalid symbol']"
+  "CARPETA_DE_BACKTEST/ACCIONES|GM|1d: ERROR RuntimeError: NYSE:GM 1d: symbol_error ['cs_cmyafpawenvs', 'sds_sym_1', 'invalid symbol']"
  ],
- "archivos_dia": 562
+ "archivos_dia": 578
 }
