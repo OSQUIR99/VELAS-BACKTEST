@@ -1,18 +1,18 @@
-Panel cripto · cierre diario 2026-12-14 (UTC) · generado 2026-12-15 19:38
-BTC 45,740 · permiso de régimen: no · diario bajista · 4h bajista · 1h bajista
-Prima de Coinbase (7 d): +0.0041 % → +1 al medio plazo
-Exceso de OI: -5.1 puntos → sin alarma (Binance (data.binance.vision))
-Financiación alta (≥ 0,02 %/8 h; ETH ≥ 0,03 %): ninguna · BTC -0.0012 · ETH 0.0004
-BTC: DVOL 68.27 · día de ±5 % en 7 d: 78.5 % · día de ±10 %: 14.8 % (racha: False, día de 5 %: True)
-ETH: DVOL 73.44 · día de ±5 % en 7 d: 86.9 % · día de ±10 %: 34.4 % (racha: False, día de 5 %: True)
+Panel cripto · cierre diario 2026-12-15 (UTC) · generado 2026-12-16 11:47
+BTC 44,306 · permiso de régimen: no · diario bajista · 4h bajista · 1h bajista
+Prima de Coinbase (7 d): +0.0039 % → +1 al medio plazo
+Exceso de OI: -0.1 puntos → sin alarma (Binance (data.binance.vision))
+Financiación alta (≥ 0,02 %/8 h; ETH ≥ 0,03 %): ninguna · BTC 0.0037 · ETH -0.0019
+BTC: DVOL 73.65 · día de ±5 % en 7 d: 78.5 % · día de ±10 %: 14.8 % (racha: False, día de 5 %: True)
+ETH: DVOL 75.8 · día de ±5 % en 7 d: 86.9 % · día de ±10 %: 34.4 % (racha: False, día de 5 %: True)
 ETF semana hasta 2026-12-11: +713 M$ (p10/p90 de 52 semanas: -1,560 / +918) · 2 semanas de salidas: False
-Ciclo: precio/media 200 semanas 0.665 (percentil 0.1) · MVRV-Z -0.166
+Ciclo: precio/media 200 semanas 0.646 (percentil 0.1) · MVRV-Z -0.206
 Altcoins permitidas: ninguna
 BTC 4h: estado B en la caja 40,832.87-51,460.50 · P(salida final alcista) 53.6 % · casos parecidos {'B tercio medio': 52.3}
 ETH 4h: estado B en la caja 1,243.20-1,726.00 · P(salida final alcista) 53.6 % · casos parecidos {'B tercio inferior': 38.0}
 BTC Elliott 4h: tramo desde 48,745.12 (baja), lleva 1.67 del anterior · 2.0 en 42,749.97: 72.0 % · 2.618 en 41,051.04: 43.1 %
 ETH Elliott 4h: tramo desde 1,497.80 (baja), lleva 1.74 del anterior · 2.0 en 1,330.68: 77.2 % · 2.618 en 1,282.91: 46.2 %
-BTC caja 4h (WS-02): posición 0.40 → rompe primero arriba 44 %
-HYPE caja 1d (WS-02): posición 0.30 → rompe primero arriba 46 %
+BTC caja 4h (WS-02): posición 0.36 → rompe primero arriba 38 %
+HYPE caja 1d (WS-02): posición 0.34 → rompe primero arriba 53 %
 Próxima apertura de Nueva York: 2026-12-16 14:30 UTC (franja de más volatilidad, sin dirección)
-Guardado en ../historial/json/2026-12-14.json
+Guardado en ../historial/json/2026-12-15.json
