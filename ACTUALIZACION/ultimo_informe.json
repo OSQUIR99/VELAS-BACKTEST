@@ -1,9 +1,17 @@
 {
- "hora": "2026-12-17 08:53:56.743819",
- "nuevas": 36551,
+ "hora": "2026-12-18 08:49:15.533718",
+ "nuevas": 36852,
  "avisos": [],
  "errores": [
-  "CARPETA_DE_BACKTEST/ACCIONES|GM|1d: ERROR RuntimeError: NYSE:GM 1d: symbol_error ['cs_txqgpivceqrp', 'sds_sym_1', 'invalid symbol']"
+  "CARPETA_DE_BACKTEST/TRADICIONAL|maiz|15m: ERROR RuntimeError: CBOT:ZC1! 15m: series_error ['cs_ziqytwyjkqap', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZC1!, 15', 'sfo-charts-free-4-tvbs-tqqnh-4@sfo-charts",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|maiz|1h: ERROR RuntimeError: CBOT:ZC1! 1h: series_error ['cs_ztvplrsdjoqf', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZC1!, 60', 'sfo-charts-free-3-tvbs-dfla9-1@sfo-charts-",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|maiz|4h: ERROR RuntimeError: CBOT:ZC1! 4h: series_error ['cs_cfdzjtgttrtp', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZC1!, 240', 'sfo-charts-free-3-tvbs-dfla9-1@sfo-charts",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|maiz|5m: ERROR RuntimeError: CBOT:ZC1! 5m: series_error ['cs_osnmkimuvcau', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZC1!, 5', 'sfo-charts-free-4-tvbs-6yqp8-7@sfo-charts-f",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|trigo|15m: ERROR RuntimeError: CBOT:ZW1! 15m: series_error ['cs_obnzclvgnrwx', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZW1!, 15', 'cnc1-charts-free-6-tvbs-thnt4-4@cnc1-char",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|trigo|1h: ERROR RuntimeError: CBOT:ZW1! 1h: series_error ['cs_fcngdlfeowmn', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZW1!, 60', 'nje1-charts-free-4-tvbs-k8wzt-8@nje1-chart",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|trigo|4h: ERROR RuntimeError: CBOT:ZW1! 4h: series_error ['cs_ziokqylxnped', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZW1!, 240', 'nje1-charts-free-3-tvbs-twifm-6@nje1-char",
+  "CARPETA_DE_BACKTEST/TRADICIONAL|trigo|5m: ERROR RuntimeError: CBOT:ZW1! 5m: series_error ['cs_jjexohsbhaqz', 'sds_1', 's1', 'unsupported resolution: CBOT_EOD:ZW1!, 5', 'nje1-charts-free-4-tvbs-k8wzt-8@nje1-charts",
+  "CARPETA_DE_BACKTEST/ACCIONES|GM|1d: ERROR RuntimeError: NYSE:GM 1d: symbol_error ['cs_qtcihiagsamx', 'sds_sym_1', 'invalid symbol']"
  ],
- "archivos_dia": 559
+ "archivos_dia": 555
 }
